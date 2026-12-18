@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kindling – turn a vague goal into a first spark</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <h1>🔥 Kindling</h1>
+  <p class="sub">Type a vague goal or problem. Get three small, concrete project ideas, each with a 3-step plan and a 15-minute starter task.</p>
+</header>
+<main>
+  <form id="f">
+    <label for="goal">What's on your mind?</label>
+    <textarea id="goal" rows="3" placeholder="e.g. I want to waste less food at home" required></textarea>
+    <div class="row">
+      <label class="tog"><input type="checkbox" id="offline"> Offline demo mode</label>
+      <button id="go" type="submit">Spark ideas</button>
+    </div>
+    <div class="chips" id="chips"></div>
+  </form>
+  <p id="status" role="status"></p>
+  <section id="results"></section>
+  <section class="board">
+    <h2>Spark board <small>(saved on this device)</small></h2>
+    <div id="board"><p class="empty">Nothing saved yet. Tap “Save” on an idea.</p></div>
+  </section>
+</main>
+<footer>Kindling · built for Hackfinity27 · AI by Pollinations (free, keyless) with an offline fallback · MIT</footer>
+<script src="src/samples.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
